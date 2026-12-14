@@ -66,3 +66,18 @@ describe('titreDepuisNom', () => {
     expect(titreDepuisNom('Ball point game')).toBe('Ball point game');
   });
 });
+
+describe('titreDepuisNom (extensions et séparateurs)', () => {
+  it('retire les extensions Google et convertit " _ "', () => {
+    expect(titreDepuisNom('Banque d_ateliers.gsheet')).toBe('Banque d ateliers');
+    expect(titreDepuisNom('Scrum _ Le guide.pdf')).toBe('Scrum : Le guide');
+  });
+});
+
+describe('estExclu (Unicode)', () => {
+  it('compare en NFC', () => {
+    const nfd = 'Exemple Projet́ X'.normalize('NFD');
+    expect(estExclu(nfd, ['Projet́ X'.normalize('NFC')])).toBe(true);
+    expect(estExclu('Projé X'.normalize('NFD'), ['Projé X'])).toBe(true);
+  });
+});

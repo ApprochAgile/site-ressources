@@ -4,7 +4,7 @@ const LISIBLES = new Set(['.pdf', '.docx', '.pptx', '.xlsx', '.xlsm', '.odp', '.
 
 export function slug(texte) {
   return texte
-    .normalize('NFD').replace(/[̀-ͯ]/g, '')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
@@ -16,8 +16,8 @@ export function estIgnore(nom) {
 }
 
 export function estExclu(chemin, termes) {
-  const bas = chemin.toLowerCase();
-  return termes.some((t) => bas.includes(t.toLowerCase()));
+  const bas = chemin.normalize('NFC').toLowerCase();
+  return termes.some((t) => bas.includes(t.normalize('NFC').toLowerCase()));
 }
 
 export function estLisible(nom) {
@@ -32,6 +32,6 @@ export function estDoublon(nom, voisins) {
 
 export function titreDepuisNom(nom) {
   const ext = extname(nom);
-  const base = ext && ext.length <= 6 ? nom.slice(0, -ext.length) : nom;
-  return base.replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+  const base = /^\.[a-z][a-z0-9]{0,7}$/i.test(ext) ? nom.slice(0, -ext.length) : nom;
+  return base.replace(/ _ /g, ' : ').replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
 }
