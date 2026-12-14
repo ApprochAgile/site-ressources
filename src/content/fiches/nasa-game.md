@@ -5,17 +5,15 @@ categories: [serious-game, equipe]
 badge: partageable
 resume: "Un exercice de survie sur la Lune où chacun classe quinze objets, puis l'équipe refait le classement en commun. Les écarts avec la solution des experts montrent ce que le travail de groupe apporte à la qualité d'une décision."
 niveau: decouverte
-duree: { min: 45, max: 60 }
-materiel: ["Liste des objets à classer", "Feuilles de classement", "Calculatrice ou tableur"]
+materiel: ["Feuilles de classement"]
 presentiel: true
-distanciel: true
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1kRBqoG_ridR1HX7evcEM7NlWHDcj571D"
 ---
 
 ## À quoi ça sert
 
-Les participants imaginent un atterrissage forcé à des centaines de kilomètres du point de rendez-vous et doivent classer des objets par importance. Un premier classement individuel est suivi d'un classement d'équipe. Le calcul de l'écart avec la référence des experts permet de comparer le résultat de l'individu et celui du groupe.
+Les participants imaginent un atterrissage forcé à plus de 200 km du point de rendez-vous et doivent classer des objets par importance. Un premier classement individuel est suivi d'un classement d'équipe. Le calcul de l'écart avec la référence des experts permet de comparer le résultat de l'individu et celui du groupe.
 
 ## Quand l'utiliser
 

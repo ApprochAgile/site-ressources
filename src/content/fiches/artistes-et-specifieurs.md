@@ -3,9 +3,8 @@ titre: "Artistes et spécifieurs"
 type: outil
 categories: [serious-game, produit]
 badge: partageable
-resume: "Un jeu de dessin par équipes où des spécifieurs décrivent une image à l'écrit et des artistes la dessinent sans jamais se parler. Sprint après sprint, l'équipe cherche comment mieux passer d'une description à un résultat conforme."
+resume: "Un jeu de dessin par équipes où des spécifieurs décrivent une image à l'écrit et des artistes la dessinent sans pouvoir se parler dans un premier temps. Sprint après sprint, l'équipe cherche comment mieux passer d'une description à un résultat conforme."
 niveau: decouverte
-duree: { min: 45, max: 60 }
 materiel: ["Feuilles et crayons", "Post-it", "Tables séparées pour chaque sous-équipe"]
 presentiel: true
 ajoute: 2026-12-14
@@ -14,7 +13,7 @@ drive: "https://drive.google.com/drive/folders/1dN3bfaQtLzYEprxFskqJZ5h82EUoOwk1
 
 ## À quoi ça sert
 
-Le jeu rend sensible la distance entre ce qui est écrit dans une spécification et ce qui est compris par celui qui réalise. Les spécifieurs ne décrivent qu'avec des mots et les artistes ne voient jamais le modèle. Entre deux sprints, l'équipe ajuste sa façon de décrire et de relire, puis compare ses progrès.
+Le jeu rend sensible la distance entre ce qui est écrit dans une spécification et ce qui est compris par celui qui réalise. Lors des premiers tours, les spécifieurs ne décrivent qu'avec des mots et les artistes ne voient pas le modèle ni ne parlent aux spécifieurs. Entre deux sprints, l'équipe ajuste sa façon de décrire et de relire, puis compare ses progrès.
 
 ## Quand l'utiliser
 
@@ -26,7 +25,7 @@ Le jeu rend sensible la distance entre ce qui est écrit dans une spécification
 
 ```mermaid
 flowchart LR
-  N0[Constituer des équipes de 5 avec 3 spécifieurs et 2 artistes]
+  N0[Former des équipes de 5 ou 6 personnes]
   N1[Séparer les deux espaces de travail]
   N2[Les spécifieurs décrivent le dessin par écrit]
   N3[Les artistes dessinent à partir de la seule description]

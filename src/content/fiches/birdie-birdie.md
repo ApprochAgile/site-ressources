@@ -5,7 +5,6 @@ categories: [serious-game, methodes]
 badge: partageable
 resume: "Une simulation de projet agile en LEGO où chaque équipe fabrique un jouet d'oiseau en quatre itérations. Le facilitateur joue un dirigeant exigeant dont les critères d'acceptation cachés poussent à dialoguer avec le client."
 niveau: decouverte
-duree: { min: 60, max: 90 }
 materiel: ["Une boîte de LEGO de plus de 200 pièces par équipe", "User stories imprimées par itération", "Tableau avec colonnes à faire, en cours et terminé"]
 presentiel: true
 ajoute: 2026-12-14
@@ -43,4 +42,4 @@ flowchart LR
 
 ## Fichiers disponibles
 
-- Un PDF de présentation du jeu, un manuel du facilitateur avec le mécanisme et les critères d'acceptation cachés, et le backlog des user stories à imprimer.
+- Un guide du facilitateur en anglais, un manuel du facilitateur en français avec le mécanisme et les critères d'acceptation cachés, et le backlog des user stories à imprimer.

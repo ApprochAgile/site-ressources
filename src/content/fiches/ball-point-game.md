@@ -5,7 +5,7 @@ categories: [serious-game, methodes]
 badge: partageable
 resume: "Un jeu d'équipe où chacun doit toucher la balle une seule fois et la faire circuler le plus vite possible. En répétant les tours, l'équipe teste ses idées d'amélioration et mesure l'effet de chaque changement."
 niveau: decouverte
-materiel: ["Plusieurs balles ou balles de tennis", "Chronomètre", "Tableau pour noter les scores"]
+materiel: ["Balles de tennis ou équivalent, en nombre suffisant"]
 presentiel: true
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1oY3LqgF49e3u9Nl6fBMBfSk5bZF-PDoH"

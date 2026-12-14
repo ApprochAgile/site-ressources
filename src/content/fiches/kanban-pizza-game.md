@@ -5,7 +5,6 @@ categories: [serious-game, methodes]
 badge: partageable
 resume: "Une simulation où des équipes fabriquent des parts de pizza en papier pour découvrir les pratiques de Kanban. Les tours successifs ajoutent visualisation du flux, limite du travail en cours, règles explicites puis commandes."
 niveau: decouverte
-duree: { min: 60, max: 90 }
 materiel: ["Papier découpé pour les pâtes", "Post-it pour les garnitures", "Fiche du four à pizza", "Fiches de définition de part de pizza", "Chronomètre"]
 presentiel: true
 ajoute: 2026-12-14

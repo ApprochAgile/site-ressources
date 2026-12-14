@@ -7,7 +7,7 @@ resume: "Un atelier en LEGO où développeurs et exploitants travaillent d'abord
 niveau: decouverte
 duree: { min: 45, max: 70 }
 participants: { min: 7, max: 9 }
-materiel: ["Deux boîtes de LEGO identiques", "Deux tables séparées", "Chronomètres", "Tableaux de bord et user stories à imprimer"]
+materiel: ["Deux boîtes de LEGO", "Deux tables séparées", "Chronomètres", "Tableaux de bord et user stories à imprimer"]
 presentiel: true
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1qfa7pEZyMaoIpOssHpjlRKjhU18dCZ90"

@@ -14,12 +14,12 @@ drive: "https://drive.google.com/drive/folders/13ewukzL9L0MvFT5871BXNeVPDaSPHAqp
 
 ## À quoi ça sert
 
-Chaque équipe reçoit un état d'avancement chiffré sur des ouvrages à réaliser et doit le traduire en tableau visuel. À la deuxième itération arrivent des événements imprévus, comme une demande urgente, un blocage ou une absence, que le tableau doit pouvoir montrer. Les équipes constatent ce qu'un bon tableau rend visible d'un coup d'oeil.
+Chaque équipe reçoit un état d'avancement chiffré sur des ouvrages à réaliser et doit le traduire en tableau visuel. À la deuxième itération arrivent des événements imprévus, comme une demande urgente, un blocage ou une absence, que le tableau doit pouvoir montrer. Les équipes constatent ce qu'un bon tableau rend visible d'un coup d'œil.
 
 ## Quand l'utiliser
 
 - Pour initier une équipe au management visuel ou à Kanban.
-- Pour améliorer un tableau existant qui n'est plus lu.
+- Pour réfléchir à un tableau de tâches lisible, utile et agréable.
 - Pour montrer la valeur d'un tableau qui expose blocages, dépendances et urgences.
 
 ## Déroulé

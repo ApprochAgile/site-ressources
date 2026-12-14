@@ -30,7 +30,7 @@ flowchart LR
   N1[Les architectes étudient les photos dans la salle 1]
   N2[Ils transmettent oralement au bâtisseur dans le sas]
   N3[Les bâtisseurs construisent dans la salle 2]
-  N4[Variante itérative avec un court coup d'oeil au bout de 10 minutes]
+  N4[Variante itérative avec coup d'œil à 10 min]
   N5[Un jury compare chaque construction aux photos]
   N6[Débrief en grand groupe]
   N0 --> N1

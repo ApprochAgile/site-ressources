@@ -3,7 +3,7 @@ titre: "Lego for Scrum"
 type: outil
 categories: [serious-game, methodes]
 badge: partageable
-resume: "Une simulation de Scrum avec des briques LEGO où plusieurs équipes construisent ensemble une ville sur des sprints successifs. Les participants vivent planification, sprint, revue et rétrospective dans un cadre simple et visuel."
+resume: "Une simulation de Scrum avec des briques LEGO où plusieurs équipes construisent ensemble un produit commun, une ville en LEGO dans le kit fourni sur des sprints successifs. Les participants vivent planification, sprint, revue et rétrospective dans un cadre simple et visuel."
 niveau: decouverte
 duree: { min: 100, max: 120 }
 participants: { min: 4, max: 25 }
