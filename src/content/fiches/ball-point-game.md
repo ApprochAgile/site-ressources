@@ -1,38 +1,45 @@
 ---
-titre: Ball Point Game
+titre: "Ball Point Game"
 type: outil
-categories: [serious-game, equipe]
+categories: [serious-game, methodes]
 badge: partageable
-resume: Une équipe fait circuler un maximum de balles en itérations courtes. En quelques tours, elle découvre l'auto-organisation, l'amélioration continue et l'écart entre estimation et réalité.
+resume: "Un jeu d'équipe où chacun doit toucher la balle une seule fois et la faire circuler le plus vite possible. En répétant les tours, l'équipe teste ses idées d'amélioration et mesure l'effet de chaque changement."
 niveau: decouverte
-ajoute: 2026-12-14
-duree: { min: 30, max: 45 }
-participants: { min: 8, max: 30 }
-materiel: [Une vingtaine de balles de tennis ou de ping-pong, Un chronomètre, Un tableau pour noter les scores]
+materiel: ["Plusieurs balles ou balles de tennis", "Chronomètre", "Tableau pour noter les scores"]
 presentiel: true
-distanciel: false
+ajoute: 2026-12-14
+drive: "https://drive.google.com/drive/folders/1oY3LqgF49e3u9Nl6fBMBfSk5bZF-PDoH"
 ---
 
 ## À quoi ça sert
 
-Faire vivre, en une demi-heure, le cycle *planifier, faire, rétrospecter* d'une itération agile. L'équipe constate qu'elle s'améliore surtout en changeant son processus, pas en « travaillant plus dur ».
+L'objectif est de faire passer un maximum de balles dans le temps imparti, avec des règles de passe contraignantes. À chaque tour, l'équipe estime son score avant de jouer, puis cherche comment faire mieux. Le jeu illustre l'amélioration continue, le rôle des contraintes et le fait que l'on apprend en essayant.
 
 ## Quand l'utiliser
 
-- En ouverture d'une formation ou d'un lancement d'équipe agile.
-- Pour illustrer l'auto-organisation et la valeur des rétrospectives.
+- Comme énergizer ou introduction aux itérations et à l'amélioration continue.
+- Pour ouvrir une discussion sur l'estimation et la prévisibilité.
+- Pour montrer qu'une équipe peut dépasser ce qu'elle jugeait possible en repensant son organisation.
 
 ## Déroulé
 
 ```mermaid
 flowchart LR
-  A[Règles du jeu] --> B[Estimation du nombre de balles]
-  B --> C[Itération de 2 minutes]
-  C --> D[Mini-rétrospective d'1 minute]
-  D --> B
-  D --> E[Débrief final après 5 itérations]
+  N0[Présenter les règles de passe]
+  N1[L'équipe estime le nombre de balles]
+  N2[Premier tour chronométré]
+  N3[Comparer le résultat à l'estimation]
+  N4[Discuter des améliorations possibles]
+  N5[Tour suivant avec les changements]
+  N6[Débrief sur l'apprentissage]
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+  N5 --> N6
 ```
 
 ## Fichiers disponibles
 
-Le support d'animation (PowerPoint) est dans le dossier *Ball point game*.
+- Une présentation d'animation avec les règles du jeu, en deux versions de charte graphique.
