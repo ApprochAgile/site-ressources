@@ -1,0 +1,96 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Carte from '../components/Carte.astro';
+import { CATEGORIES, IDS_CATEGORIES } from '../lib/categories';
+
+const fiches = (await getCollection('fiches')).sort((a, b) =>
+  a.data.titre.localeCompare(b.data.titre, 'fr'),
+);
+---
+<Base titre="Catalogue">
+  <h1>Catalogue</h1>
+  <form class="filtres" id="filtres">
+    <label>Type
+      <select name="type">
+        <option value="">Tous</option>
+        <option value="outil">Outils et jeux</option>
+        <option value="doc">Docs</option>
+      </select>
+    </label>
+    <label>Catégorie
+      <select name="categorie">
+        <option value="">Toutes</option>
+        {IDS_CATEGORIES.map((id) => <option value={id}>{CATEGORIES[id].nom}</option>)}
+      </select>
+    </label>
+    <label>Badge
+      <select name="badge">
+        <option value="">Tous</option>
+        <option value="partageable">Partageable</option>
+        <option value="personnel">Personnel</option>
+      </select>
+    </label>
+    <label>Durée max
+      <select name="dureeMax">
+        <option value="">Peu importe</option>
+        <option value="15">15 min</option>
+        <option value="30">30 min</option>
+        <option value="60">1 h</option>
+        <option value="120">2 h</option>
+      </select>
+    </label>
+    <label>Participants
+      <input name="participants" type="number" min="1" placeholder="ex. 12" />
+    </label>
+  </form>
+  <p id="compteur" class="meta" aria-live="polite"></p>
+  <div class="grille" id="grille">
+    {fiches.map((f) => <Carte fiche={f} />)}
+  </div>
+</Base>
+
+<script>
+  import { correspond, lireCarte, type Filtres } from '../lib/filtres';
+
+  const form = document.getElementById('filtres') as HTMLFormElement;
+  const cartes = Array.from(document.querySelectorAll<HTMLElement>('#grille .carte'));
+  const compteur = document.getElementById('compteur')!;
+
+  // Pré-remplit les filtres depuis l'URL (ex. ?categorie=retrospective depuis l'accueil).
+  const params = new URLSearchParams(location.search);
+  for (const [cle, valeur] of params) {
+    const champ = form.elements.namedItem(cle) as HTMLInputElement | HTMLSelectElement | null;
+    if (!champ) continue;
+    if (champ instanceof HTMLSelectElement && ![...champ.options].some((o) => o.value === valeur)) continue;
+    champ.value = valeur;
+  }
+
+  function lireFiltres(): Filtres {
+    const d = new FormData(form);
+    const texte = (k: string) => (d.get(k) as string) || undefined;
+    const nombre = (k: string) => (d.get(k) ? Number(d.get(k)) : undefined);
+    return {
+      type: texte('type'),
+      categorie: texte('categorie'),
+      badge: texte('badge'),
+      dureeMax: nombre('dureeMax'),
+      participants: nombre('participants'),
+    };
+  }
+
+  function appliquer() {
+    const f = lireFiltres();
+    let visibles = 0;
+    for (const c of cartes) {
+      const ok = correspond(lireCarte(c.dataset), f);
+      c.hidden = !ok;
+      if (ok) visibles++;
+    }
+    compteur.textContent = `${visibles} ressource${visibles > 1 ? 's' : ''}`;
+  }
+
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('input', appliquer);
+  appliquer();
+</script>

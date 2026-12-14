@@ -1,0 +1,37 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { categorie } from '../lib/categories';
+import { lien } from '../lib/lien';
+import Badge from './Badge.astro';
+
+interface Props { fiche: CollectionEntry<'fiches'> }
+const { fiche } = Astro.props;
+const d = fiche.data;
+const principale = categorie(d.categories[0]);
+const base = import.meta.env.BASE_URL;
+---
+<a
+  class="carte"
+  href={lien(base, `fiches/${fiche.id}/`)}
+  style={`--couleur: ${principale.couleur}`}
+  data-type={d.type}
+  data-categories={d.categories.join(',')}
+  data-badge={d.badge}
+  data-duree-min={d.duree?.min}
+  data-participants-min={d.participants?.min}
+  data-participants-max={d.participants?.max}
+>
+  <div class="meta">
+    {d.categories.map((c) => (
+      <span class="pastille" style={`--couleur: ${categorie(c).couleur}`}>{categorie(c).nom}</span>
+    ))}
+  </div>
+  <h3>{d.titre}</h3>
+  <p>{d.resume}</p>
+  <div class="meta">
+    <Badge badge={d.badge} />
+    {d.type === 'doc' && <span>Doc</span>}
+    {d.duree && <span>{d.duree.min}–{d.duree.max} min</span>}
+    {d.participants && <span>{d.participants.min}–{d.participants.max} pers.</span>}
+  </div>
+</a>

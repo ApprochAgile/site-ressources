@@ -1,0 +1,56 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Carte from '../components/Carte.astro';
+import { CATEGORIES, IDS_CATEGORIES } from '../lib/categories';
+import { lien } from '../lib/lien';
+
+const fiches = await getCollection('fiches');
+const base = import.meta.env.BASE_URL;
+const compte = (id: string) => fiches.filter((f) => (f.data.categories as string[]).includes(id)).length;
+const recents = [...fiches]
+  .sort((a, b) => b.data.ajoute.getTime() - a.data.ajoute.getTime() || a.data.titre.localeCompare(b.data.titre, 'fr'))
+  .slice(0, 6);
+---
+<Base titre="Accueil">
+  <link slot="head" rel="stylesheet" href={lien(base, 'pagefind/pagefind-ui.css')} />
+
+  <h1>Mes ressources</h1>
+  <p class="meta">{fiches.length} fiche{fiches.length > 1 ? 's' : ''} · outils, jeux et lectures pour animer et accompagner</p>
+
+  <div id="recherche" style="margin: 1.5rem 0 2rem"></div>
+
+  <h2>Par catégorie</h2>
+  <div class="grille">
+    {IDS_CATEGORIES.map((id) => (
+      <a class="carte" href={lien(base, `catalogue/?categorie=${id}`)} style={`--couleur: ${CATEGORIES[id].couleur}`}>
+        <h3>{CATEGORIES[id].nom}</h3>
+        <p>{compte(id)} fiche{compte(id) > 1 ? 's' : ''}</p>
+      </a>
+    ))}
+  </div>
+
+  <h2>Ajouts récents</h2>
+  <div class="grille">
+    {recents.map((f) => <Carte fiche={f} />)}
+  </div>
+
+  <script is:inline define:vars={{ base }}>
+    const chemin = (base.endsWith('/') ? base : base + '/') + 'pagefind/';
+    const s = document.createElement('script');
+    s.src = chemin + 'pagefind-ui.js';
+    s.onload = () => {
+      new PagefindUI({
+        element: '#recherche',
+        bundlePath: chemin,
+        showSubResults: false,
+        showImages: false,
+        translations: { placeholder: 'Rechercher un outil, un livre, un thème…', zero_results: 'Aucun résultat pour [SEARCH_TERM]' },
+      });
+    };
+    s.onerror = () => {
+      document.getElementById('recherche').textContent = 'La recherche est disponible sur le site construit (npm run build).';
+    };
+    document.head.appendChild(s);
+  </script>
+</Base>

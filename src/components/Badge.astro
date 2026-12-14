@@ -1,0 +1,6 @@
+---
+interface Props { badge: 'partageable' | 'personnel' }
+const { badge } = Astro.props;
+const libelle = badge === 'partageable' ? 'Partageable' : 'Personnel';
+---
+<span class={`badge badge-${badge}`}>{libelle}</span>

@@ -1,0 +1,61 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Badge from '../../components/Badge.astro';
+import { categorie } from '../../lib/categories';
+
+export async function getStaticPaths() {
+  const fiches = await getCollection('fiches');
+  const sansRendu = fiches.filter((f) => !f.rendered);
+  if (sansRendu.length) {
+    throw new Error(`Rendu Markdown échoué (voir "Error rendering" plus haut) : ${sansRendu.map((f) => f.id).join(', ')}`);
+  }
+  return fiches.map((fiche) => ({ params: { id: fiche.id }, props: { fiche } }));
+}
+
+interface Props { fiche: CollectionEntry<'fiches'> }
+const { fiche } = Astro.props;
+const d = fiche.data;
+const { Content } = await render(fiche);
+---
+<Base titre={d.titre}>
+  <article data-pagefind-body>
+    <div class="meta" data-pagefind-ignore>
+      {d.categories.map((c) => (
+        <span class="pastille" style={`--couleur: ${categorie(c).couleur}`} data-pagefind-filter="categorie">{categorie(c).nom}</span>
+      ))}
+      <Badge badge={d.badge} />
+    </div>
+    <h1>{d.titre}</h1>
+    <p><strong>{d.resume}</strong></p>
+
+    <div class="meta" data-pagefind-ignore>
+      {d.duree && <span><span aria-hidden="true">⏱</span> {d.duree.min}–{d.duree.max} min</span>}
+      {d.participants && <span><span aria-hidden="true">👥</span> {d.participants.min}–{d.participants.max} personnes</span>}
+      {d.presentiel && <span>Présentiel</span>}
+      {d.distanciel && <span>Distanciel</span>}
+      {d.auteurs && <span><span aria-hidden="true">✍</span> {d.auteurs.join(', ')}</span>}
+      {d.annee && <span>{d.annee}</span>}
+      {d.langue && <span>{d.langue === 'fr' ? 'Français' : 'Anglais'}</span>}
+    </div>
+
+    {d.materiel && (
+      <>
+        <h2>Matériel</h2>
+        <ul>{d.materiel.map((m) => <li>{m}</li>)}</ul>
+      </>
+    )}
+
+    <p class="meta" data-pagefind-ignore style="gap: 0.75rem; margin-top: 1.25rem">
+      {d.drive
+        ? <a class="bouton" href={d.drive} target="_blank" rel="noopener">Ouvrir le fichier</a>
+        : <span>Lien vers le fichier à venir</span>}
+      {d.notebooklm && <a class="bouton secondaire" href={d.notebooklm} target="_blank" rel="noopener">Interroger dans NotebookLM</a>}
+    </p>
+    {d.ou_se_procurer && <p class="meta">Où se procurer : {d.ou_se_procurer}</p>}
+
+    <div class="contenu-fiche">
+      <Content />
+    </div>
+  </article>
+</Base>

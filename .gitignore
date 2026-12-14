@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.astro/
+.env
+termes-exclus.txt
+
+# Documents de travail (conception, plans) : gardés en local, hors du dépôt public
+docs/
