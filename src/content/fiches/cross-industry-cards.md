@@ -11,7 +11,7 @@ drive: "https://drive.google.com/drive/folders/1rWakwYzp9lRBEnYoZqtpFkJdkIOveO58
 
 ## À quoi ça sert
 
-Les cartes décrivent en une ligne une idée ou un modèle réussi : plateforme entre particuliers, abonnement, paiement à l'usage, objets connectés, expérience plutôt que produit, solidarité. Elles viennent de secteurs sans rapport entre eux.
+Les cartes décrivent en une ligne une idée ou un modèle réussi : plateforme entre particuliers, personnalisation, paiement à l'usage, objets connectés, expérience plutôt que produit, solidarité. Elles viennent de secteurs sans rapport entre eux.
 
 On tire une carte et on se demande comment l'appliquer à son propre sujet. Cette analogie forcée mène vers des idées auxquelles on ne pensait pas.
 

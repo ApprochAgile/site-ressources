@@ -6,7 +6,6 @@ badge: partageable
 resume: "Un jeu de planification où les joueurs, dans la peau d'un comité de direction, ordonnent des projets sur douze mois, mois après mois, malgré des événements imprévus. Il fait toucher du doigt l'intérêt de livrer de la valeur par petits morceaux."
 niveau: decouverte
 duree: { min: 90, max: 90 }
-participants: { min: 3, max: 6 }
 materiel: ["Plan de jeu imprimé en A3","Liste des besoins à découper","Cartes événements","Tableau blanc"]
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1yq5LOQ8IdbJ9zhD5-esahySBHW8GTgbv"
@@ -16,7 +15,7 @@ drive: "https://drive.google.com/drive/folders/1yq5LOQ8IdbJ9zhD5-esahySBHW8GTgbv
 
 Les équipes doivent placer sur un calendrier annuel des besoins qui ont chacun une durée et une rentabilité. Certains besoins ne rapportent qu'une fois entièrement terminés, d'autres produisent de la valeur dès les premières livraisons et peuvent être arrêtés.
 
-Chaque mois, un événement vient bousculer les plans. Le débriefing met en regard le temps passé à planifier et les gains obtenus.
+Chaque mois, un événement vient bousculer les plans. Le débriefing met en regard le temps passé à planifier et la valeur créée par les projets agiles et non agiles.
 
 ## Quand l'utiliser
 

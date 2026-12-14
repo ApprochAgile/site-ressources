@@ -3,7 +3,7 @@ titre: "Contraintes de créativité"
 type: outil
 categories: [ideation]
 badge: partageable
-resume: "Un atelier de créativité qui impose des contraintes volontairement fortes, comme un budget minuscule, un délai court ou l'absence de numérique, pour pousser à trouver des idées plus simples et plus originales."
+resume: "Un atelier de créativité qui impose des contraintes volontairement fortes. Exemples : un budget de 100 euros, deux semaines, pas de numérique."
 niveau: decouverte
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1LVg4I8DdDOaUGAkvJ7cSj9VWZ4KcfiFg"

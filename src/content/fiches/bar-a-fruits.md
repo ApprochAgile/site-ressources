@@ -6,7 +6,6 @@ badge: partageable
 resume: "Un jeu de priorisation où des équipes classent quinze fruits selon leur valeur puis leur effort de préparation, pour composer le cocktail le plus rentable pour deux profils de clients. Il travaille le consensus et la priorisation par la valeur."
 niveau: decouverte
 duree: { min: 30, max: 40 }
-participants: { min: 3, max: 6 }
 materiel: ["Vignettes fruits plastifiées","Post-it numérotés selon Fibonacci","Pâte adhésive","Feutres"]
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1EpREf1Ceq048S3tG22OmbjMIYnTS291f"
@@ -16,7 +15,7 @@ drive: "https://drive.google.com/drive/folders/1EpREf1Ceq048S3tG22OmbjMIYnTS291f
 
 Les équipes estiment la valeur de chaque fruit, puis la complexité de sa préparation, sur deux échelles. Elles choisissent ensuite quatre fruits pour un cocktail adapté à un adulte et à un enfant.
 
-Le jeu fait vivre la recherche de consensus et montre pourquoi la valeur seule ne suffit pas à ordonner un travail.
+Le jeu fait vivre la recherche de consensus et le passage d'un classement par valeur à un classement valeur et effort.
 
 ## Quand l'utiliser
 

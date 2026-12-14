@@ -3,10 +3,9 @@ titre: "XP Game"
 type: outil
 categories: [serious-game, methodes]
 badge: partageable
-resume: "Un jeu en équipe en trois itérations qui fait découvrir la planification d'Extreme Programming : estimer des tâches simples, choisir un plan de livraison, puis l'exécuter chronomètre en main. La vélocité mesurée sert à mieux planifier le tour suivant."
+resume: "Un jeu en équipe en trois itérations qui fait découvrir la planification d'Extreme Programming : estimer des tâches simples, choisir un plan de livraison, puis l'exécuter sablier en main. La vélocité mesurée sert à mieux planifier le tour suivant."
 niveau: decouverte
 duree: { min: 180, max: 180 }
-participants: { min: 4, max: 6 }
 materiel: ["Cartes de stories","Sablier","Cartes à jouer et dés","Feuilles de score"]
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1Cw2hCCIVkudKWp0AxgtkP9HnOVNTxdvU"
@@ -22,7 +21,7 @@ Au fil des itérations, l'équipe constate que sa vélocité passée l'aide à p
 
 - Pour introduire le jeu du planning et la vélocité à des équipes et à leurs clients.
 - Pour rapprocher le métier et le développement autour d'un exercice commun.
-- Comme atelier d'une demi-journée avec des débriefings entre chaque itération.
+- Comme atelier de trois heures, avec un débriefing après chaque itération.
 
 ## Déroulé
 

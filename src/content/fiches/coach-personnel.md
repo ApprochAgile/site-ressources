@@ -11,7 +11,7 @@ drive: "https://drive.google.com/drive/folders/11Ma93IxsrrHfMwkaTY9zP3xGRQEE0p0x
 
 ## À quoi ça sert
 
-Chaque carte présente un personnage célèbre, son histoire en quelques lignes et trois qualités associées. L'idée est de se demander comment ce personnage aborderait la situation à laquelle on fait face.
+Chaque carte présente un personnage célèbre, quelques mots clés. L'idée est de se demander comment ce personnage aborderait la situation à laquelle on fait face.
 
 Ce regard décalé aide à sortir de ses réflexes et à envisager d'autres attitudes ou d'autres solutions.
 

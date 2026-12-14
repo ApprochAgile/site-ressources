@@ -1,5 +1,5 @@
 ---
-titre: "Recueil de serious games (Canopy)"
+titre: "Recueil de serious games"
 type: outil
 categories: [serious-game]
 badge: partageable
@@ -11,7 +11,7 @@ drive: "https://drive.google.com/drive/folders/1QXmtE7mmVQ0WYYbEutv9h1S4xyGavUFw
 
 ## À quoi ça sert
 
-Ce recueil rassemble une centaine de jeux destinés à animer des ateliers collaboratifs. Chaque jeu est présenté avec son but, son temps indicatif et ses règles.
+Ce recueil rassemble près de cent vingt jeux destinés à animer des ateliers collaboratifs. Chaque jeu est présenté avec son but, son temps indicatif et ses règles.
 
 Les jeux sont rangés par besoin : se découvrir, apprendre une méthode, générer des idées, prioriser, améliorer son fonctionnement. Il sert de catalogue où piocher selon le contexte.
 

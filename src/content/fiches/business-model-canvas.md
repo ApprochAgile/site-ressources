@@ -29,8 +29,8 @@ flowchart LR
   N1[Identifier les segments de clients]
   N2[Définir la proposition de valeur]
   N3[Décrire canaux et relations]
-  N4[Lister revenus et coûts]
-  N5[Compléter ressources et partenaires]
+  N4[Compléter activités, ressources et partenaires]
+  N5[Lister revenus et coûts]
   N6[Revoir la cohérence d'ensemble]
   N0 --> N1
   N1 --> N2

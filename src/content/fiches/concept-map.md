@@ -3,7 +3,7 @@ titre: "Concept Map"
 type: outil
 categories: [ideation, facilitation]
 badge: partageable
-resume: "Un canevas d'une page pour décrire un concept de produit, de service ou d'organisation : nom, proposition de valeur, utilisateurs, fonctionnalités, éléments différenciants, histoire à raconter et place dans la routine des utilisateurs."
+resume: "Un canevas d'une page pour décrire un concept de produit, de service ou d'organisation : nom, proposition de valeur, utilisateurs, fonctionnalités, éléments différenciants, histoire à raconter et place dans la routine des utilisateurs. Elle convient à un produit, un espace, un contenu, un service ou une organisation."
 niveau: decouverte
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1gaFunawn7r-4kf26udHCDbwIgh7gFdgA"

@@ -14,7 +14,7 @@ drive: "https://drive.google.com/drive/folders/1DQ9uYhpYpwAcIJNGjVpuYNJhLdA5Vobu
 
 Le scénario place chaque joueur dans un canot de sauvetage, loin de toute côte, avec quinze objets à classer du plus utile au moins utile. L'exercice se fait d'abord seul, puis en groupe, et les deux classements sont comparés à celui d'un panel d'experts.
 
-Il met en évidence, chiffres à l'appui, ce que le groupe gagne en discutant, écoutant et argumentant plutôt qu'en suivant le plus sûr de lui.
+Il met en évidence, chiffres à l'appui, ce que le groupe gagne en discutant, écoutant et argumentant plutôt que de laisser la hiérarchie ou le plus sûr de lui trancher.
 
 ## Quand l'utiliser
 

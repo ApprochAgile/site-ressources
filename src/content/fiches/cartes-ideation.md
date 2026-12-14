@@ -1,5 +1,5 @@
 ---
-titre: "Cartes idéation (Canopy)"
+titre: "Cartes idéation"
 type: outil
 categories: [ideation]
 badge: partageable
@@ -42,4 +42,4 @@ flowchart LR
 
 ## Fichiers disponibles
 
-- Une présentation de cartes illustrées, à imprimer ou à projeter.
+- Une présentation de cartes illustrées au format Keynote.
