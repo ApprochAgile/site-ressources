@@ -6,7 +6,6 @@ badge: partageable
 resume: "Une affiche qui croise le comportement et le résultat pour savoir quand célébrer. Elle valorise l'apprentissage, y compris après un échec, et invite à mener des expériences plutôt qu'à subir les changements."
 niveau: decouverte
 presentiel: true
-distanciel: true
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1rzJwqY3C5kKVAZxyvIWFMRJi0Bhbpwl7"
 ---

@@ -41,4 +41,4 @@ flowchart LR
 ## Fichiers disponibles
 
 - Un dessin en PDF de type mur d'humeurs avec de nombreux personnages dans des situations variées.
-- La fiche d'animation correspondante se trouve dans la boîte à outils Talenco.
+- La fiche d'animation correspondante se trouve dans la fiche Fiches outils d'animation.

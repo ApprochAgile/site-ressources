@@ -1,5 +1,5 @@
 ---
-titre: "Fiches outils Talenco"
+titre: "Fiches outils d'animation"
 type: outil
 categories: [retrospective, facilitation, ice-breaker]
 badge: partageable
@@ -48,4 +48,3 @@ flowchart LR
 - Se présenter en trois hashtags : brise-glace de présentation.
 - Speed boat : état des lieux d'un projet.
 - Starfish : plan d'action en cinq branches.
-- Un modèle de message de suivi après une séance.

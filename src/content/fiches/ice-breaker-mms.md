@@ -5,7 +5,7 @@ categories: [ice-breaker]
 badge: partageable
 resume: "Un brise-glace avec des bonbons colorés. Chaque participant tire un bonbon et répond à une question liée à sa couleur, ce qui lance la conversation sans effort."
 niveau: decouverte
-materiel: ["Bonbons colorés", "Une boîte"]
+materiel: ["Bonbons colorés"]
 presentiel: true
 ajoute: 2026-12-14
 drive: "https://drive.google.com/file/d/1bjIDpNEZHokjiZ12K7I7sHm_rKr8xssi/view?usp=drivesdk"
@@ -13,7 +13,7 @@ drive: "https://drive.google.com/file/d/1bjIDpNEZHokjiZ12K7I7sHm_rKr8xssi/view?u
 
 ## À quoi ça sert
 
-Chaque couleur correspond à un thème, par exemple un souvenir d'enfance, un savoir-faire ou une chose apprise récemment. Le tirage au sort rend l'exercice ludique et lève la gêne. Le groupe en apprend un peu plus sur chacun.
+Chaque couleur est associée à une question. Le tirage au sort rend l'exercice ludique et lève la gêne. Le groupe en apprend un peu plus sur chacun.
 
 ## Quand l'utiliser
 
@@ -27,7 +27,7 @@ Chaque couleur correspond à un thème, par exemple un souvenir d'enfance, un sa
 flowchart LR
   N0[Mettre les bonbons dans une boîte]
   N1[Chacun en tire un au hasard]
-  N2[Lire la question liée à la couleur]
+  N2[Lire la question de la couleur]
   N3[Répondre devant le groupe]
   N4[Passer au suivant]
   N0 --> N1

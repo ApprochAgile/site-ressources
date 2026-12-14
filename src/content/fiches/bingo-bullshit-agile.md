@@ -1,5 +1,5 @@
 ---
-titre: "Bingo du bullshit agile (Conserto)"
+titre: "Bingo du bullshit agile"
 type: outil
 categories: [ice-breaker]
 badge: partageable

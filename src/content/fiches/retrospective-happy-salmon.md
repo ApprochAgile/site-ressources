@@ -3,9 +3,9 @@ titre: "Rétrospective Happy Salmon"
 type: outil
 categories: [retrospective, ice-breaker]
 badge: partageable
-resume: "Une rétrospective visuelle où une rivière dessinée sur une grande feuille représente le parcours de l'équipe. Les participants collent des étiquettes illustrées selon quatre types de retours : plaisir, points forts, points durs et pistes de changement."
+resume: "Une rétrospective visuelle où une rivière dessinée sur une grande feuille représente le parcours de l'équipe. Les participants collent des étiquettes illustrées, de quatre types différents, pour exprimer leurs retours."
 niveau: decouverte
-materiel: ["Grand papier ou paperboard", "Étiquettes imprimées", "Post-its", "Feutres"]
+materiel: ["Grand papier ou paperboard", "Étiquettes imprimées"]
 presentiel: true
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1nFnz790hiTrldVjIF8Ph98zUty6zq0TO"
@@ -13,7 +13,7 @@ drive: "https://drive.google.com/drive/folders/1nFnz790hiTrldVjIF8Ph98zUty6zq0TO
 
 ## À quoi ça sert
 
-La métaphore de la rivière aide à raconter un parcours, avec ses étapes, ses obstacles et ses sources de joie. Les étiquettes illustrées guident le type de retour attendu. Le format s'inspire d'un jeu de cartes d'ambiance dont il ne reprend que l'idée.
+La métaphore de la rivière aide à raconter un parcours, avec ses étapes, ses obstacles et ses sources de joie. Quatre types d'étiquettes illustrées guident le type de retour attendu.
 
 ## Quand l'utiliser
 

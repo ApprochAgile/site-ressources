@@ -12,7 +12,7 @@ drive: "https://drive.google.com/drive/folders/1-Zd0Dq5jzFvZpzk4JskIiEK4syYxEmw_
 
 ## À quoi ça sert
 
-Le décor médiéval donne un cadre narratif à la rétrospective. Chacun retrace son parcours sur un chemin, partage ce qu'il a pensé, dit, vu, entendu et ressenti, puis le groupe identifie les rites à garder, les rôles à clarifier et les outils utiles. Ce document décrit seulement le format, sans reprendre les contenus de la série.
+Le décor médiéval donne un cadre narratif à la rétrospective. Chacun retrace son parcours sur un chemin, partage ce qu'il a pensé, dit, vu, entendu et ressenti, puis le groupe identifie les rites à garder, les rôles à clarifier et les outils utiles.
 
 ## Quand l'utiliser
 

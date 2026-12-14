@@ -13,7 +13,7 @@ drive: "https://drive.google.com/drive/folders/17-FJPbqjrfjAH5lvbzF5sb5rDOcgPdZi
 
 ## À quoi ça sert
 
-Le support affiche plusieurs portraits de personnalités connues et une case Moi. Les participants s'en servent pour se comparer, hiérarchiser ou justifier un choix. L'exercice montre que classer est subjectif et qu'il faut des critères partagés.
+Le support réunit des portraits de personnalités très différentes, qui servent de point de comparaison. Les participants s'en servent pour se situer, hiérarchiser ou justifier un choix. L'exercice montre que classer est subjectif et qu'il faut des critères partagés.
 
 ## Quand l'utiliser
 
@@ -27,7 +27,7 @@ Le support affiche plusieurs portraits de personnalités connues et une case Moi
 flowchart LR
   N0[Afficher les portraits]
   N1[Choisir un critère de classement]
-  N2[Chacun classe les portraits et sa propre place]
+  N2[Chacun classe les portraits et justifie son choix]
   N3[Comparer les classements]
   N4[Relier au besoin de critères communs]
   N0 --> N1
@@ -38,4 +38,4 @@ flowchart LR
 
 ## Fichiers disponibles
 
-- Un PDF de deux pages de portraits à imprimer. Les images appartiennent à leurs ayants droit et ne sont pas reproduites ici.
+- Un PDF de portraits à imprimer.

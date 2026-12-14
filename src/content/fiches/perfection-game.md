@@ -7,7 +7,6 @@ resume: "Un format de feedback en trois questions : donner une note sur dix, dir
 niveau: decouverte
 materiel: ["Fiche de feedback imprimée"]
 presentiel: true
-distanciel: true
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1aFk4bQ-Nyy-aZSvYEFMh9zsopzF6md45"
 ---
