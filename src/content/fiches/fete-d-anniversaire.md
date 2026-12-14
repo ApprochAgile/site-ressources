@@ -40,5 +40,5 @@ flowchart LR
 
 ## Fichiers disponibles
 
-- Une présentation avec les objectifs, le pitch, l'enjeu du sprint, les critères INVEST et un rappel des définitions.
-- Le backlog de départ se met en place dans un tableau de suivi à dupliquer pour chaque atelier.
+- Une présentation PowerPoint avec les objectifs, le pitch, l'enjeu du sprint, les critères INVEST et un rappel des définitions.
+- La présentation renvoie vers un tableau en ligne contenant le backlog de départ, à dupliquer pour chaque atelier.

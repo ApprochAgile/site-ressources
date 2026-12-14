@@ -17,7 +17,7 @@ Le côté gauche traite le produit, le côté droit le marché. Le canevas pose 
 
 ## Quand l'utiliser
 
-- Pour clarifier une idée de produit ou de startup en quelques dizaines de minutes.
+- Pour clarifier une idée de produit ou de startup rapidement.
 - Pour repérer les hypothèses les plus risquées avant d'investir.
 - Pour comparer plusieurs pistes ou faire évoluer un modèle existant.
 
@@ -25,12 +25,12 @@ Le côté gauche traite le produit, le côté droit le marché. Le canevas pose 
 
 ```mermaid
 flowchart LR
-  N0[Cibler les segments de clients]
-  N1[Décrire les problèmes]
-  N2[Formuler la proposition de valeur]
-  N3[Esquisser la solution]
-  N4[Renseigner canaux revenus et coûts]
-  N5[Choisir les hypothèses à tester]
+  N0[Segments et problèmes]
+  N1[Proposition de valeur]
+  N2[Solution]
+  N3[Canaux]
+  N4[Métriques clés]
+  N5[Coûts revenus et avantage]
   N0 --> N1
   N1 --> N2
   N2 --> N3

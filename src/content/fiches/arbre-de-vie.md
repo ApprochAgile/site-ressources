@@ -3,7 +3,7 @@ titre: "Arbre de vie"
 type: outil
 categories: [equipe, ice-breaker]
 badge: partageable
-resume: "Un exercice de présentation personnelle où chacun dessine un arbre dont chaque partie représente un aspect de sa vie : racines, tronc, branches, feuilles et fruits. Il crée du lien et de la confiance dans un groupe."
+resume: "Un exercice de présentation personnelle où chacun dessine un arbre dont chaque partie représente un aspect de sa vie : racines, tronc, branches, feuilles et fruits. Il aide à se connaître autrement que par son rôle."
 niveau: decouverte
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/18W8POpNgNb8TQyoFOtgy0_j-zxVRFNqD"
@@ -29,13 +29,11 @@ flowchart LR
   N1[Dessiner son arbre seul]
   N2[Compléter chaque partie]
   N3[Présenter son arbre au groupe]
-  N4[Écouter sans juger]
-  N5[Conclure par un tour de retours]
+  N4[Échanger sur les points communs]
   N0 --> N1
   N1 --> N2
   N2 --> N3
   N3 --> N4
-  N4 --> N5
 ```
 
 ## Fichiers disponibles

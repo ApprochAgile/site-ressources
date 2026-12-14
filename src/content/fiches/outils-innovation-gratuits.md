@@ -1,5 +1,5 @@
 ---
-titre: "Shiftup : outils gratuits (Jurgen Appelo)"
+titre: "Outils gratuits d'innovation et de modèles économiques"
 type: outil
 categories: [produit, ideation]
 badge: partageable

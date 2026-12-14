@@ -13,7 +13,7 @@ drive: "https://drive.google.com/file/d/1LOTgY8TeO2mxRnb_LbpN7BO3h0nH0quy/view?u
 
 Un persona est un portrait fictif mais réaliste d'un groupe d'utilisateurs. Il donne un visage à des données de recherche et aide l'équipe à décider en pensant à la personne concernée.
 
-Les modèles proposés sont une fiche générique, une version orientée données et une version orientée décisionnel, avec des exemples remplis.
+Les modèles proposés sont une fiche générique, une version orientée données et une version orientée décisionnel,.
 
 ## Quand l'utiliser
 
@@ -41,4 +41,4 @@ flowchart LR
 ## Fichiers disponibles
 
 - Une présentation sur la définition du persona et les bonnes pratiques.
-- Plusieurs modèles de fiche à remplir, vierges ou avec un exemple, au format PowerPoint, PDF ou image.
+- Plusieurs modèles de fiche à remplir, vierges, au format PowerPoint, PDF ou image.

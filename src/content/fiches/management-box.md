@@ -41,4 +41,4 @@ flowchart LR
 ## Fichiers disponibles
 
 - Des dossiers par jeu, avec supports à projeter en PowerPoint et fiches à imprimer en PDF ou Word.
-- Quiz, autodiagnostic de confiance, listes de valeurs, cibles, feuilles de synthèse et fiches sur les croyances limitantes.
+- Quiz, autodiagnostic de confiance, listes de valeurs, cibles, cibles et fiches individuelles et fiches sur les croyances limitantes.

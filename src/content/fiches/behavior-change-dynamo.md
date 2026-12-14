@@ -19,7 +19,7 @@ Au centre, une phrase d'identité donne le sens de la démarche. Le canevas aide
 
 - Pour accompagner un changement de pratique individuel ou d'équipe.
 - Pour construire une nouvelle habitude pas à pas.
-- Pour préparer un plan d'action personnel en atelier de coaching.
+- Pour préparer un plan d'action personnel.
 
 ## Déroulé
 

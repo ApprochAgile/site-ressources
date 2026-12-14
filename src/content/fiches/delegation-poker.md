@@ -3,7 +3,7 @@ titre: "Delegation Poker"
 type: outil
 categories: [equipe, serious-game]
 badge: partageable
-resume: "Un jeu de cartes pour clarifier qui décide de quoi dans une équipe, en choisissant parmi sept niveaux de délégation, de l'annonce de la décision à la délégation complète. Fait partie des pratiques de management agile."
+resume: "Un jeu de cartes pour clarifier qui décide de quoi dans une équipe, en choisissant parmi sept niveaux de délégation, de l'annonce de la décision à la délégation complète."
 niveau: decouverte
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1C-kGSArcml4OTjrVKOlvVO9jbGBV4zKa"

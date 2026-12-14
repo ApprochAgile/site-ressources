@@ -5,14 +5,14 @@ categories: [equipe, serious-game]
 badge: partageable
 resume: "Un jeu de tuiles pour imaginer des structures d'organisation en équipes et rôles, face à une situation et des contraintes données. Il fait discuter spécialisation, équipes pluridisciplinaires et dépendances. Supports en anglais."
 niveau: decouverte
-materiel: ["Tuiles de rôles imprimées","Tuiles d'équipes"]
+materiel: ["Tuiles de rôles imprimées","Pièces à imprimer et découper"]
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/17sWYIX3c8lFSl6VzZk55YbDTR91AM0yF"
 ---
 
 ## À quoi ça sert
 
-Les joueurs se lancent des défis : une situation, un objectif et des contraintes. Ils répondent en construisant une structure avec des tuiles d'équipes et de rôles posées à plat.
+Chaque joueur propose aux autres un scénario d'entreprise avec un objectif et des limites. Les autres répondent en bâtissant une structure avec des tuiles d'équipes et de rôles posées à plat.
 
 Les équipes se touchent pour montrer leurs collaborations. Il n'y a ni gagnant ni perdant : l'enjeu est de discuter avantages et risques de chaque structure.
 

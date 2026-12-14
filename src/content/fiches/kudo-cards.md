@@ -14,13 +14,13 @@ drive: "https://drive.google.com/drive/folders/1SjFtfpmuwMAcnsqEnmoJWi-I9r5kLwE_
 
 Les kudo cards sont de petites cartes qui expriment un merci ou un bravo. N'importe qui peut en remettre à un collègue pour souligner un geste ou un bon travail.
 
-La pratique est gratuite et légère. Elle renforce la reconnaissance entre pairs et l'ambiance d'équipe.
+La pratique est simple et légère. Elle renforce la reconnaissance entre pairs et l'ambiance d'équipe.
 
 ## Quand l'utiliser
 
 - Pour installer une culture de reconnaissance dans l'équipe.
 - Pour clore une rétrospective par des remerciements.
-- Pour valoriser une contribution sans passer par la hiérarchie.
+- Pour valoriser une contribution.
 
 ## Déroulé
 

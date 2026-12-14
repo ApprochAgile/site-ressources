@@ -41,4 +41,4 @@ flowchart LR
 ## Fichiers disponibles
 
 - Une présentation avec les règles et un modèle de carte, au format PowerPoint.
-- Un document de conception avec la liste des biais et des questions, et un tableur de suivi.
+- Un document de conception avec la liste des biais et des questions, et un tableur listant les cartes par catégorie.

@@ -3,7 +3,7 @@ titre: "Fast Codev"
 type: outil
 categories: [equipe, facilitation]
 badge: partageable
-resume: "Un format court de co-développement : un participant expose un sujet, un petit groupe de consultants le questionne puis propose de l'aide, avec un animateur qui tient le temps. Durée totale indiquée sur l'affiche : environ 36 minutes."
+resume: "Un format court de co-développement : un participant expose un sujet, un petit groupe de consultants le questionne puis propose de l'aide, avec un animateur. Les étapes chronométrées de l'affiche totalisent 36 minutes."
 niveau: decouverte
 duree: { min: 36, max: 36 }
 participants: { min: 5, max: 7 }

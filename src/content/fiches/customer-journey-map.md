@@ -11,7 +11,7 @@ drive: "https://drive.google.com/drive/folders/1y5pFRy-a92088vlDh45fH5Xty5xN2ueA
 
 ## À quoi ça sert
 
-La carte de parcours suit une personne étape par étape, depuis sa prise de conscience d'un besoin jusqu'à l'après-usage. Pour chaque étape, on note ce qu'elle fait, ce qu'elle pense et ce qu'elle ressent.
+La carte de parcours suit une personne étape par étape, avant, pendant et après l'usage. Pour chaque étape, on note ce qu'elle fait, ce qu'elle pense et ce qu'elle ressent.
 
 La courbe des émotions révèle les moments agréables et les points de friction. Elle débouche sur des opportunités concrètes d'amélioration.
 
@@ -41,4 +41,4 @@ flowchart LR
 ## Fichiers disponibles
 
 - Le modèle vierge en français et en anglais, au format PDF.
-- Une version PowerPoint bilingue à adapter et à imprimer en grand format.
+- Une version PowerPoint bilingue à adapter.
