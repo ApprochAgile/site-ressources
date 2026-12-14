@@ -1,17 +1,19 @@
-import { readFileSync, existsSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname } from 'node:path';
 import { trouverLienPour } from './fusion.mjs';
 
-const guillemets = (s) => `"${String(s).replace(/[\u0000-\u001f]/g, ' ').replace(/\\/g, '\\\\').replace(/"/g, '\\"')}"`;
+const guillemets = (s) => `"${String(s).replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]/g, ' ').replace(/\\/g, '\\\\').replace(/"/g, '\\"')}"`;
 
 /** En-tête YAML d'une fiche, depuis l'entrée du scan, son classement et son lien Drive. */
 export function squelette(entree, classement, lienDrive, date) {
   if (!/^[a-z0-9-]+$/.test(entree.id ?? '')) throw new Error(`id invalide : ${entree.id}`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`date invalide : ${date}`);
+  if (!['outil', 'doc'].includes(entree.type)) throw new Error(`type invalide : ${entree.type}`);
   if (!classement?.categories?.length || !classement.badge) throw new Error(`classement incomplet pour ${entree.id}`);
-  if (entree.contient_exclu && lienDrive.includes('/drive/folders/')) {
-    throw new Error(`${entree.id} : contenu exclu, le lien ne doit pas pointer vers un dossier`);
+  if (classement.categories.some((c) => !/^[a-z0-9-]+$/.test(c))) throw new Error(`catégorie invalide pour ${entree.id}`);
+  if (entree.contient_exclu && lienDrive && !lienDrive.includes('/file/d/')) {
+    throw new Error(`${entree.id} : contenu exclu, seul un lien vers un fichier (/file/d/) est accepté, pas un dossier`);
   }
   const lignes = [
     '---',
@@ -59,9 +61,13 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     process.stdout.write(entete);
   } else {
     const cible = fileURLToPath(new URL(`../../src/content/fiches/${id}.md`, import.meta.url));
-    if (existsSync(cible) && !forcer) erreur(`${cible} existe déjà (--forcer pour écraser)`);
     mkdirSync(dirname(cible), { recursive: true });
-    writeFileSync(cible, `${entete}\n`, 'utf8');
+    try {
+      writeFileSync(cible, `${entete}\n`, { encoding: 'utf8', flag: forcer ? 'w' : 'wx' });
+    } catch (e) {
+      if (e.code === 'EEXIST') erreur(`${cible} existe déjà (--forcer pour écraser)`);
+      throw e;
+    }
     console.log(`✓ ${cible}`);
   }
 }

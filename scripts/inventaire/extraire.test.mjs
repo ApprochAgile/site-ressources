@@ -59,4 +59,25 @@ describe('extraire', () => {
   it('pdf invalide : null', async () => {
     expect(await extraire(txt('a.pdf', 'pas un pdf'))).toBeNull();
   });
+  it('rtf : accents, unicode, paragraphes, groupes ignorés', async () => {
+    const r = await extraire(txt('b.rtf', "{\\rtf1\\ansi{\\fonttbl{\\f0 Arial;}}\\pard Caf\\'e9 ok\\par Suite\\u233? fin}"));
+    expect(r).toContain('Café ok');
+    expect(r).not.toContain('Arial');
+    expect(r.split('\n')).toContain('Suiteé fin');
+  });
+  it('rtf : groupe {\\*...} retiré', async () => {
+    expect(await extraire(txt('c.rtf', '{\\rtf1 A{\\*\\generator Secret;}B\\tab C}'))).toBe('AB C');
+  });
+  it('pptx : notes via les relations', async () => {
+    const p = await zip('n.pptx', {
+      'ppt/slides/slide1.xml': '<a:t>Un</a:t>',
+      'ppt/slides/_rels/slide1.xml.rels': '<Relationships><Relationship Id="r1" Target="../notesSlides/notesSlide7.xml" Type="x/notesSlide"/></Relationships>',
+      'ppt/notesSlides/notesSlide7.xml': '<a:t>Dire bonjour</a:t>',
+      'ppt/slides/slide2.xml': '<a:t>Deux</a:t>',
+    });
+    expect(await extraire(p)).toBe('--- diapo 1 ---\nUn\n[notes] Dire bonjour\n--- diapo 2 ---\nDeux');
+  });
+  it('html : entités nommées', async () => {
+    expect(await extraire(txt('e.html', '<p>caf&eacute;&nbsp;&agrave; l&rsquo;&eacute;t&eacute;&hellip;</p>'))).toBe('café à l’été…');
+  });
 });

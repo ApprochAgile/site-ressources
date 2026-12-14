@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import yaml from 'js-yaml';
 import { squelette } from './squelette.mjs';
 
 const scan = { id: 'ball-point-game', type: 'outil', titre: 'Ball point game', contient_exclu: false };
@@ -48,5 +49,19 @@ describe('squelette', () => {
   });
   it('refuse une date invalide', () => {
     expect(() => squelette(scan, cl, dossier, '15/12/2026')).toThrow(/date/);
+  });
+  it('contenu exclu : seuls les liens /file/d/ sont acceptés', () => {
+    expect(() => squelette({ ...scan, contient_exclu: true }, cl, 'https://docs.google.com/document/d/x', '2026-12-15')).toThrow();
+  });
+  it('refuse catégorie ou type invalides', () => {
+    expect(() => squelette(scan, { ...cl, categories: ['a\nb'] }, dossier, '2026-12-15')).toThrow(/catégorie/);
+    expect(() => squelette({ ...scan, type: 'x' }, cl, dossier, '2026-12-15')).toThrow(/type/);
+  });
+  it('titre piégé relu par js-yaml', () => {
+    const titre = '- a: b # c\nd\u2028e \\ "q"';
+    const entete = squelette(scan, { ...cl, titre }, dossier, '2026-12-15');
+    const doc = yaml.load(entete.split('---')[1]);
+    expect(doc.titre).toBe('- a: b # c d e \\ "q"');
+    expect(doc.categories).toEqual(['serious-game', 'equipe']);
   });
 });
