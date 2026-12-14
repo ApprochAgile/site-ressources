@@ -24,24 +24,32 @@ function trouverLien(index, cle) {
   return { url: entree?.url ?? '', ambigu: false };
 }
 
-export function fusionner(scan, drive, classement = {}) {
+export function construireIndex(drive) {
   const index = new Map();
   for (const [k, v] of Object.entries(drive)) {
     const n = norm(k);
     index.set(n, index.has(n) ? AMBIGU : v);
   }
+  return index;
+}
+
+/** Lien Drive d'une entrée du scan : { url, remarque } (remarque vide si tout va bien). */
+export function trouverLienPour(entree, drive, index = construireIndex(drive)) {
+  if (entree.contient_exclu && !entree.fichier_principal) {
+    return { url: '', remarque: 'fichier principal absent (contenu exclu)' };
+  }
+  const res = trouverLien(index, entree.contient_exclu ? entree.fichier_principal : entree.chemin);
+  if (res.ambigu) return { url: '', remarque: 'lien Drive ambigu' };
+  return { url: res.url, remarque: res.url ? '' : 'lien Drive introuvable' };
+}
+
+export function fusionner(scan, drive, classement = {}) {
+  const index = construireIndex(drive);
   return scan.map((r) => {
     const c = classement[r.id] ?? {};
     const remarques = [];
-    let lien = '';
-    if (r.contient_exclu && !r.fichier_principal) {
-      remarques.push('fichier principal absent (contenu exclu)');
-    } else {
-      const res = trouverLien(index, r.contient_exclu ? r.fichier_principal : r.chemin);
-      lien = res.url;
-      if (res.ambigu) remarques.push('lien Drive ambigu');
-      else if (!lien) remarques.push('lien Drive introuvable');
-    }
+    const { url: lien, remarque } = trouverLienPour(r, drive, index);
+    if (remarque) remarques.push(remarque);
     const categories = c.categories ?? [];
     for (const x of categories) if (!IDS_CATEGORIES.includes(x)) remarques.push(`catégorie inconnue : ${x}`);
     if (c.remarques) remarques.push(c.remarques);
