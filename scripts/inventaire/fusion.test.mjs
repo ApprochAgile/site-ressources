@@ -49,12 +49,32 @@ describe('fusionner', () => {
   });
 });
 
+describe('sécurité', () => {
+  it('clés Drive ambiguës', () => {
+    const [r] = fusionner([base], {
+      'Outils et jeux/A': { url: 'u1' }, 'Outils et jeux/A ': { url: 'u2' },
+    }, {});
+    expect(r.drive).toBe('');
+    expect(r.remarques).toContain('lien Drive ambigu');
+  });
+  it('contenu exclu sans fichier principal : pas de repli sur le dossier', () => {
+    const [r] = fusionner([{ ...base, contient_exclu: true, fichier_principal: null }],
+      { 'Outils et jeux/A': { url: 'https://d/dossier' } }, {});
+    expect(r.drive).toBe('');
+    expect(r.remarques).toContain('fichier principal absent (contenu exclu)');
+  });
+  it('neutralise les formules CSV', () => {
+    const csv = versCsv(fusionner([{ ...base, titre: '=1+1' }], { 'Outils et jeux/A': { url: 'u' } }, {}));
+    expect(csv).toContain(";'=1+1;");
+  });
+});
+
 describe('versCsv', () => {
   it('BOM, séparateur, CRLF, échappement', () => {
     const rows = fusionner([{ ...base, titre: 'A;B "x"', a_verifier: true }],
       { 'Outils et jeux/A': { url: 'u' } }, {});
     const csv = versCsv(rows);
-    expect(csv.startsWith('﻿id;type;titre;categories;badge;a_verifier;fichiers;formats;drive;chemin;remarques\r\n')).toBe(true);
+    expect(csv.startsWith('\uFEFFid;type;titre;categories;badge;a_verifier;fichiers;formats;drive;chemin;remarques\r\n')).toBe(true);
     expect(csv).toContain('"A;B ""x"""');
     expect(csv).toContain(';oui;2;pdf, pptx;u;');
     expect(csv.endsWith('\r\n')).toBe(true);

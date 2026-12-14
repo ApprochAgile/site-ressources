@@ -13,20 +13,35 @@ const EXT_GOOGLE = /\.(gdoc|gsheet|gslides)$/i;
 
 const norm = (s) => s.normalize('NFC').trim();
 
+const AMBIGU = Symbol('ambigu');
+
+// Retourne { url, ambigu }.
 function trouverLien(index, cle) {
-  if (!cle) return '';
+  if (!cle) return { url: '', ambigu: false };
   const k = norm(cle);
   const entree = index.get(k) ?? index.get(k.replace(EXT_GOOGLE, ''));
-  return entree?.url ?? '';
+  if (entree === AMBIGU) return { url: '', ambigu: true };
+  return { url: entree?.url ?? '', ambigu: false };
 }
 
 export function fusionner(scan, drive, classement = {}) {
-  const index = new Map(Object.entries(drive).map(([k, v]) => [norm(k), v]));
+  const index = new Map();
+  for (const [k, v] of Object.entries(drive)) {
+    const n = norm(k);
+    index.set(n, index.has(n) ? AMBIGU : v);
+  }
   return scan.map((r) => {
     const c = classement[r.id] ?? {};
     const remarques = [];
-    const lien = trouverLien(index, r.contient_exclu ? r.fichier_principal : r.chemin);
-    if (!lien) remarques.push('lien Drive introuvable');
+    let lien = '';
+    if (r.contient_exclu && !r.fichier_principal) {
+      remarques.push('fichier principal absent (contenu exclu)');
+    } else {
+      const res = trouverLien(index, r.contient_exclu ? r.fichier_principal : r.chemin);
+      lien = res.url;
+      if (res.ambigu) remarques.push('lien Drive ambigu');
+      else if (!lien) remarques.push('lien Drive introuvable');
+    }
     const categories = c.categories ?? [];
     for (const x of categories) if (!IDS_CATEGORIES.includes(x)) remarques.push(`catégorie inconnue : ${x}`);
     if (c.remarques) remarques.push(c.remarques);
@@ -48,7 +63,8 @@ export function fusionner(scan, drive, classement = {}) {
 }
 
 function cellule(v) {
-  const s = String(v);
+  let s = String(v);
+  if (/^[=+\-@\t\r]/.test(s)) s = `'${s}`;
   return /[;"\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
@@ -63,8 +79,24 @@ export function versCsv(rows) {
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const [fScan, fDrive, fClassement, fSortie] = process.argv.slice(2);
-  const lire = (f) => JSON.parse(readFileSync(f, 'utf8'));
-  const rows = fusionner(lire(fScan), lire(fDrive), existsSync(fClassement) ? lire(fClassement) : {});
+  if (!fScan || !fDrive || !fSortie) {
+    console.error('Usage : node scripts/inventaire/fusion.mjs <scan.json> <drive.json> <classement.json> <sortie.csv>');
+    process.exit(1);
+  }
+  const lire = (f) => {
+    try {
+      return JSON.parse(readFileSync(f, 'utf8'));
+    } catch (e) {
+      console.error(`Lecture impossible de ${f} : ${e.message}`);
+      process.exit(1);
+    }
+  };
+  const classement = fClassement && existsSync(fClassement) ? lire(fClassement) : {};
+  if (classement === null || typeof classement !== 'object' || Array.isArray(classement)) {
+    console.error(`${fClassement} doit contenir un objet JSON`);
+    process.exit(1);
+  }
+  const rows = fusionner(lire(fScan), lire(fDrive), classement);
   mkdirSync(dirname(fSortie), { recursive: true });
   writeFileSync(fSortie, versCsv(rows), 'utf8');
   const avec = rows.filter((r) => r.drive).length;
