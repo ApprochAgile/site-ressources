@@ -3,6 +3,7 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Badge from '../../components/Badge.astro';
 import { categorie } from '../../lib/categories';
+import { intervalle } from '../../lib/intervalle';
 
 export async function getStaticPaths() {
   const fiches = await getCollection('fiches');
@@ -30,8 +31,8 @@ const { Content } = await render(fiche);
     <p><strong>{d.resume}</strong></p>
 
     <div class="meta" data-pagefind-ignore>
-      {d.duree && <span><span aria-hidden="true">⏱</span> {d.duree.min}–{d.duree.max} min</span>}
-      {d.participants && <span><span aria-hidden="true">👥</span> {d.participants.min}–{d.participants.max} personnes</span>}
+      {d.duree && <span><span aria-hidden="true">⏱</span> {intervalle(d.duree)} min</span>}
+      {d.participants && <span><span aria-hidden="true">👥</span> {intervalle(d.participants)} personnes</span>}
       {d.presentiel && <span>Présentiel</span>}
       {d.distanciel && <span>Distanciel</span>}
       {d.auteurs && <span><span aria-hidden="true">✍</span> {d.auteurs.join(', ')}</span>}

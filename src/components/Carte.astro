@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import { categorie } from '../lib/categories';
 import { lien } from '../lib/lien';
+import { intervalle } from '../lib/intervalle';
 import Badge from './Badge.astro';
 
 interface Props { fiche: CollectionEntry<'fiches'> }
@@ -31,7 +32,7 @@ const base = import.meta.env.BASE_URL;
   <div class="meta">
     <Badge badge={d.badge} />
     {d.type === 'doc' && <span>Doc</span>}
-    {d.duree && <span>{d.duree.min}–{d.duree.max} min</span>}
-    {d.participants && <span>{d.participants.min}–{d.participants.max} pers.</span>}
+    {d.duree && <span>{intervalle(d.duree)} min</span>}
+    {d.participants && <span>{intervalle(d.participants)} pers.</span>}
   </div>
 </a>
