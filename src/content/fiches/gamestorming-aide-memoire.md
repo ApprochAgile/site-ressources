@@ -3,7 +3,7 @@ titre: "Gamestorming : aide-mémoire"
 type: outil
 categories: [facilitation, ideation]
 badge: partageable
-resume: "Un aide-mémoire en ligne autour du Gamestorming, une collection de jeux et d'exercices pour innover, imaginer et collaborer. Il sert de point d'entrée pour retrouver rapidement un jeu adapté à un atelier créatif."
+resume: "Un aide-mémoire en ligne autour du Gamestorming, une collection de jeux et d'exercices pour innover, imaginer et collaborer. Il peut servir de point d'entrée pour retrouver rapidement un jeu adapté à un atelier créatif."
 niveau: decouverte
 ajoute: 2026-12-14
 drive: "https://drive.google.com/file/d/1ggx6om6DioH0J248Ot2Rw8wO631YbUeH/view?usp=drivesdk"
@@ -11,7 +11,7 @@ drive: "https://drive.google.com/file/d/1ggx6om6DioH0J248Ot2Rw8wO631YbUeH/view?u
 
 ## À quoi ça sert
 
-Le Gamestorming réunit des jeux de réflexion collective pour ouvrir des idées, les explorer puis les resserrer. Cet aide-mémoire résume l'ensemble pour s'y retrouver vite.
+Le Gamestorming réunit des jeux de réflexion collective pour ouvrir des idées, les explorer puis les resserrer. Cet aide-mémoire sert de repère rapide pour s'y retrouver.
 
 Il convient comme référence rapide avant un atelier de créativité ou de cadrage.
 

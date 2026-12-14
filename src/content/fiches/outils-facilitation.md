@@ -45,4 +45,5 @@ flowchart LR
 - Des règles d'ateliers de créativité, de co-construction et de réunion d'échange, et des règles de jeux collaboratifs.
 - Des supports de communication et de présentation des pratiques.
 - Des cartes pour réunions, un jeu sur les pratiques collaboratives et des trames d'atelier, ainsi qu'un tableau de bord des pratiques.
-- Des cartes mentales sur l'organisation des démarches.
+- Des cartes mentales au format XMind autour de la facilitation et des réunions de lancement.
+- Des déroulés d'ateliers pratiques : planning poker, kanban, créativité, cartes mentales, rétrospective, management visuel, speed meeting.

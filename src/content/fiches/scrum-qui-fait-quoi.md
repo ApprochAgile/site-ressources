@@ -3,7 +3,7 @@ titre: "Scrum : qui fait quoi ?"
 type: outil
 categories: [methodes, serious-game]
 badge: partageable
-resume: "Un jeu de cartes d'activités pour clarifier qui fait quoi dans une équipe Scrum. Les participants attribuent chaque action au product owner, au Scrum Master, à l'équipe ou au manager, et débattent des écarts."
+resume: "Un jeu de cartes d'activités pour clarifier qui fait quoi dans une équipe Scrum. Les participants attribuent chaque action au product owner, au Scrum Master, à l'équipe, au manager, à tout le monde ou à personne, et débattent des écarts."
 niveau: decouverte
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1P5Jxhrckp44fX3o94dk1DGKF7vpyI2xk"

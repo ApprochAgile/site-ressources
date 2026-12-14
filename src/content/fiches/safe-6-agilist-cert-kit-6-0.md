@@ -11,7 +11,7 @@ drive: "https://drive.google.com/drive/folders/1OIWGHt1QrpOrpxl2_7NhOSoOoWXuHE6n
 
 ## À quoi ça sert
 
-Ce kit accompagne les personnes certifiées SAFe 6 Agilist. Il décrit les bons usages du titre, de l'acronyme et du logo de certification sur un CV, un profil en ligne ou un document.
+Ce kit accompagne les personnes certifiées SAFe 6 Agilist. Il décrit les bons usages du titre, de l'acronyme et du logo de certification sur un CV, un profil en ligne ou un document. Le kit est destiné aux personnes certifiées. Le titre se rattache à la personne, pas à son entreprise : il ne doit pas figurer sur le site ou les supports d'une société.
 
 Il s'inscrit à la fin d'un parcours de formation et de certification, pas comme un outil d'animation.
 

@@ -1,5 +1,5 @@
 ---
-titre: "Préparer un atelier avec les 7P (Conserto)"
+titre: "Préparer un atelier avec les 7P"
 type: outil
 categories: [facilitation]
 badge: partageable
@@ -13,7 +13,7 @@ drive: "https://drive.google.com/drive/folders/11ds7QElZtmVzWeVBFSvqLPgauaO60b7A
 
 Cette version des 7P pose une question par rubrique pour cadrer un atelier : pourquoi le faire, qui invite-t-on, que prépare-t-on, quel déroulé, quel résultat, quelle logistique et quels risques.
 
-On la remplit en quelques minutes pour partager une même vision avec les personnes impliquées.
+On la remplit rapidement pour partager une même vision avec les personnes impliquées.
 
 ## Quand l'utiliser
 

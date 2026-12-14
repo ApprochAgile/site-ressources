@@ -11,9 +11,9 @@ drive: "https://drive.google.com/file/d/1b_fCgLymOQ_N8K5azDWpUgl7w1o9nZ8L/view?u
 
 ## À quoi ça sert
 
-Cette banque d'ateliers est un tableur en ligne qui rassemble des formats d'animation à piocher. Elle évite de repartir de zéro à chaque préparation et permet de comparer plusieurs options.
+Cette banque d'ateliers est un tableur en ligne qui rassemble des formats d'animation à piocher.
 
-On y parcourt les ateliers pour trouver celui qui correspond à l'objectif, au groupe et au temps disponible.
+On y parcourt les ateliers pour retrouver un format adapté à son besoin.
 
 ## Quand l'utiliser
 

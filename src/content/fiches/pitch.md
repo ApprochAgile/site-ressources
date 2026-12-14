@@ -3,7 +3,7 @@ titre: "Pitch"
 type: outil
 categories: [facilitation]
 badge: partageable
-resume: "Un kit pour construire un pitch convaincant : une fiche de synthèse sur les clés d'une prise de parole réussie et deux canevas pour structurer le message, l'un pour un projet et l'autre pour une histoire."
+resume: "Un kit pour construire un pitch convaincant : une fiche de synthèse sur les clés d'une prise de parole réussie et deux canevas pour structurer le message, l'un pour un projet et l'autre pour une histoire. Il aide à se préparer à convaincre en peu de temps."
 niveau: decouverte
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1kYwVE6undnd87a9WnxITzEb5rx6m1A_-"
@@ -40,6 +40,6 @@ flowchart LR
 
 ## Fichiers disponibles
 
-- Une fiche de synthèse et une présentation sur les clés d'un pitch réussi.
+- Une fiche de synthèse sur les clés d'un pitch réussi, en PDF.
 - Deux canevas PDF : un pour un projet, un pour une histoire à raconter.
 - Un fichier d'accompagnement qui précise les conditions de réutilisation.

@@ -18,7 +18,7 @@ Les désaccords sont tranchés par la discussion dans un temps fixé. Des cartes
 ## Quand l'utiliser
 
 - Pour créer la définition de fini d'une équipe.
-- Pour réviser cette définition de temps en temps, quand l'équipe a évolué.
+- Pour réviser cette définition tous les deux ou trois mois environ, quand l'équipe a évolué.
 - Pour aligner développeurs, product owner et parties prenantes sur la qualité attendue.
 
 ## Déroulé

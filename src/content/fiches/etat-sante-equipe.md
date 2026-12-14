@@ -1,5 +1,5 @@
 ---
-titre: "Squad Health Check (Spotify)"
+titre: "Bilan de santé d'équipe"
 type: outil
 categories: [equipe, retrospective]
 badge: partageable
@@ -11,9 +11,9 @@ drive: "https://drive.google.com/drive/folders/1BdCUsGk9VE5HFvArfrwR1FzA3beG3-MW
 
 ## À quoi ça sert
 
-Le bilan de santé d'équipe propose une liste de thèmes, comme la qualité du code, le plaisir de travailler ou la vitesse de livraison. Pour chacun, les membres choisissent un état, vert, orange ou rouge, et une tendance.
+Le bilan de santé d'équipe propose une liste de thèmes, comme la qualité du code, le plaisir de travailler ou la vitesse de livraison. Pour chacun, les membres choisissent un état, vert, jaune ou rouge, et une tendance.
 
-La discussion qui suit sert à repérer les écarts de perception et à décider d'actions concrètes. Répété à intervalles réguliers, il montre la progression de l'équipe.
+La discussion qui suit sert à repérer les écarts de perception et à décider d'actions concrètes. Répété à intervalles réguliers, il montre la progression de l'équipe. L'outil sert à aider l'équipe, pas à la juger.
 
 ## Quand l'utiliser
 
@@ -40,4 +40,4 @@ flowchart LR
 
 ## Fichiers disponibles
 
-- Un support de présentation du modèle, au format PDF, qui décrit la démarche et les thèmes d'évaluation.
+- Un support PDF qui décrit la démarche, avec les cartes de santé et les cartes de vote à imprimer, chaque thème illustré par un exemple très positif et un exemple très négatif.

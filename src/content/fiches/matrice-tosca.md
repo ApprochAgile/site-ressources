@@ -11,7 +11,7 @@ drive: "https://drive.google.com/drive/folders/16sH4pBxD02eduXqr2e37PR0KTFOy4Moj
 
 ## À quoi ça sert
 
-TOSCA aide à comprendre un problème en le regardant sous cinq angles : les symptômes, la personne qui porte le sujet, le succès espéré, les contraintes et les acteurs concernés.
+TOSCA aide à comprendre un problème en le regardant sous cinq angles : les symptômes, le responsable du sujet, le succès espéré, les contraintes et les acteurs concernés.
 
 Le groupe itère sur la grille puis formule la meilleure question possible, ce qui évite de foncer sur une solution mal ciblée.
 
@@ -26,7 +26,7 @@ Le groupe itère sur la grille puis formule la meilleure question possible, ce q
 ```mermaid
 flowchart LR
   N0[Décrire les symptômes]
-  N1[Identifier qui porte le sujet]
+  N1[Identifier le responsable du sujet]
   N2[Imaginer le succès]
   N3[Lister les contraintes]
   N4[Recenser les acteurs]

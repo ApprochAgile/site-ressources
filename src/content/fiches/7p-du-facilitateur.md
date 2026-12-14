@@ -3,7 +3,7 @@ titre: "Les 7P du facilitateur"
 type: outil
 categories: [facilitation]
 badge: partageable
-resume: "Une grille de préparation d'atelier fondée sur sept mots commençant par P. Elle aide à vérifier l'objectif, les participants, le contenu, le déroulé, la préparation, la logistique et les risques avant d'animer."
+resume: "Une grille de préparation d'atelier fondée sur sept mots commençant par P. Elle aide à vérifier l'objectif, les participants, le résultat attendu, le déroulé, la préparation, la logistique et les risques avant d'animer."
 niveau: decouverte
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1HJOD1wnitzuzFSjviSg9iqekbbtW2F4n"
@@ -28,14 +28,16 @@ flowchart LR
   N0[Clarifier le but]
   N1[Identifier les participants]
   N2[Définir le produit attendu]
-  N3[Construire le processus]
-  N4[Anticiper la logistique]
-  N5[Repérer les pièges]
+  N3[Lister la préparation]
+  N4[Construire le processus]
+  N5[Anticiper la logistique]
+  N6[Repérer les pièges]
   N0 --> N1
   N1 --> N2
   N2 --> N3
   N3 --> N4
   N4 --> N5
+  N5 --> N6
 ```
 
 ## Fichiers disponibles

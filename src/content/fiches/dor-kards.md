@@ -3,7 +3,7 @@ titre: "DoR Kards"
 type: outil
 categories: [methodes, produit]
 badge: partageable
-resume: "Un kit d'atelier pour construire la définition de prêt d'une équipe, c'est-à-dire ce qu'un élément du backlog doit contenir pour être estimé et développé sereinement. Il s'appuie sur des cartes de critères."
+resume: "Un kit d'atelier pour construire la définition de prêt d'une équipe, c'est-à-dire ce qu'un élément du backlog doit contenir pour que l'équipe puisse l'estimer et le réaliser sans mauvaise surprise. Il s'appuie sur des cartes de critères."
 niveau: decouverte
 ajoute: 2026-12-14
 drive: "https://drive.google.com/drive/folders/1rRlMePGXY686CCibzsQYWLhmM2spekkG"
